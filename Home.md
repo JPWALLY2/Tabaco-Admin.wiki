@@ -11,3 +11,7 @@
 **E-mail**: jacowally8@gmail.com
 
 ## Motivação/Justificativa
+Com o atual crescimento da tecnologia, muitos empresas que gerenciam produtos estão optando por sistemas que facilitam 
+ de forma organizada esse gerenciamento, por isso será implementado um sistema administrativo para gerenciar a entrada de tabaco e saída de produtos da empresa de tabaco.
+
+## Objetivo Geral
