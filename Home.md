@@ -25,10 +25,19 @@ A seguir será apresentado os Objetivos Específicos:
 * Desenvolver diagrama de casos de uso;
 * Desenvolver Banco de Dados;
 * Desenvolver **CRUD's** do sistema;
+* 
 
 
 ## Requisitos funcionais
 A seguir são vistos os requisitos funcionais do sistema proposto:
+* Fazer o Login de administradores;
+* Cadastro de instrutores;
+* Cadastro de produtores;
+
 
 ## Requisitos não-funcionais
 A seguir são vistos os requisitos não-funcionais do sistema proposto:
+* O acesso ao sistema ocorre mediante a autenticação do administrador;
+* O sistema deverá ser responsivo;
+* O sistema web deverá ser desenvolvido com a framework laravel;
+
